@@ -2,46 +2,92 @@
 title: "LLM-Driven AutoML for Cross-Lingual Handwritten OCR: Closed-Loop Neural Architecture Search with GPT-5, GPT-4o, and Claude Sonnet 4"
 date: 2025-10-28
 publishDate: 2025-10-28
+draft: false
+featured: true
+
 authors:
   - "**Mobina Kashaniyan**"
   - Amirhossein Ghassemi
   - Nasser Mozayani
+
 publication_types:
   - "1"
+
 publication: "In *2025 15th International Conference on Computer and Knowledge Engineering (ICCKE)*, IEEE, 2025, pp. 1–6."
 conference: "2025 15th International Conference on Computer and Knowledge Engineering (ICCKE)"
 publisher: "IEEE"
 doi: "10.1109/ICCKE68588.2025.11273810"
 arxiv: "2607.15509"
 url_pdf: "https://mobinakashaniyan.github.io/papers/llm-driven-automl-cross-lingual-handwritten-ocr.pdf"
+
 abstract: "Handwritten text recognition across diverse scripts remains a challenging problem in machine learning because each language and writing system introduces unique visual structures, character shapes, and recognition demands. This paper introduces a fully automated and cross-lingual LLM-driven AutoML pipeline for handwritten optical character recognition. The proposed closed-loop neural architecture search framework uses large language models, including GPT-5, GPT-4o, and Claude Sonnet 4, to independently generate, evaluate, and refine neural network architectures for handwritten OCR without manual intervention, domain-specific preprocessing, or human model selection. The approach is evaluated on Arabic, English, and Persian handwritten text recognition, demonstrating its relevance to multilingual OCR, low-resource language processing, document intelligence, neural architecture search, and LLM-based automated model design."
-summary: "A fully automated LLM-driven AutoML framework for cross-lingual handwritten OCR using closed-loop neural architecture search with GPT-5, GPT-4o, and Claude Sonnet 4 across Arabic, English, and Persian scripts."
+
+summary: "An agentic OCR / LLM-driven AutoML framework for cross-lingual handwritten text recognition. Closed-loop neural architecture search with GPT-5, GPT-4o, and Claude Sonnet 4 across Arabic, English, and Persian scripts."
+
 tags:
+  - Agentic OCR
+  - Agentic AI
+  - Agentic AutoML
+  - OCR Agents
+  - LLM Agents
+  - AI Agents
+  - Autonomous OCR
   - Handwritten OCR
+  - Handwritten Text Recognition
+  - HTR
+  - Optical Character Recognition
+  - OCR
   - Cross-Lingual OCR
   - Multilingual OCR
-  - Optical Character Recognition
-  - Handwritten Text Recognition
+  - Multilingual Handwriting Recognition
+  - Arabic OCR
+  - Persian OCR
+  - Farsi OCR
+  - English Handwriting Recognition
+  - Arabic Handwriting Recognition
+  - Persian Handwriting Recognition
+  - Document AI
+  - Document Intelligence
+  - Intelligent Document Processing
+  - Document Understanding
+  - Historical Document Recognition
+  - Archive Digitization
+  - Computer Vision
+  - Scene Text Recognition
+  - Offline Handwriting Recognition
+  - Online Handwriting Recognition
   - AutoML
-  - Neural Architecture Search
+  - Automated Machine Learning
   - LLM-Driven AutoML
+  - LLM-Based AutoML
+  - Neural Architecture Search
+  - NAS
+  - Closed-Loop NAS
+  - Automated Model Design
+  - Automated Neural Architecture Design
   - Large Language Models
   - GPT-5
   - GPT-4o
   - Claude Sonnet 4
-  - LLM Agents
-  - Automated Model Design
-  - Document Intelligence
+  - Multi-Agent AI
+  - Autonomous AI Agents
+  - Low-Resource Languages
+  - Low-Resource NLP
+  - Cross-Lingual Learning
   - Multilingual AI
-  - Arabic Handwriting Recognition
-  - Persian Handwriting Recognition
-  - Low-Resource Language Processing
-  - Computer Vision for Text Recognition
+  - ICCKE 2025
+  - arXiv:2607.15509
+
 categories:
   - Conference Paper
+  - Artificial Intelligence
+  - Computer Vision
+  - Document AI
+
 sitemap:
   priority: 1.0
   changefreq: monthly
+
 links:
   - icon_pack: fas
     icon: file-pdf
@@ -65,17 +111,23 @@ links:
     url: "https://mobinakashaniyan.github.io/post/llm-driven-automl-cross-lingual-handwritten-ocr/"
 ---
 
-This paper contributes to research on **handwritten OCR, cross-lingual OCR, multilingual AI, AutoML, neural architecture search, and LLM-driven model design** by introducing a fully automated pipeline for handwritten optical character recognition across multiple scripts.
+**Conference paper** at *2025 15th International Conference on Computer and Knowledge Engineering (ICCKE)*, IEEE: [LLM-Driven AutoML for Cross-Lingual Handwritten OCR: Closed-Loop Neural Architecture Search with GPT-5, GPT-4o, and Claude Sonnet 4](https://doi.org/10.1109/ICCKE68588.2025.11273810) by **Mobina Kashaniyan**, **Amirhossein Ghassemi**, and **Nasser Mozayani**. Also available as [arXiv:2607.15509](https://arxiv.org/abs/2607.15509).
 
-Unlike traditional OCR approaches that rely on manual neural architecture design, language-specific preprocessing, or expert-guided model selection, this work uses **large language models** to generate, evaluate, and refine OCR architectures in a **closed-loop neural architecture search** process.
+Handwritten OCR and handwritten text recognition (HTR) remain difficult when scripts differ in character shape, connectivity, and writing style. Arabic, Persian (Farsi), and English handwriting, in particular, place different demands on optical character recognition systems, which makes multilingual and cross-lingual OCR hard to solve with one manually designed model.
 
-The proposed framework applies **GPT-5, GPT-4o, and Claude Sonnet 4** to automate model design for **Arabic, English, and Persian handwritten text recognition**. By testing the method across scripts with different visual and linguistic characteristics, the paper highlights the potential of **LLM-driven AutoML** for scalable multilingual OCR and low-resource language applications.
+This paper introduces an **agentic OCR** pipeline: large language models act as **OCR agents** that design, evaluate, and refine recognition architectures without manual architecture selection or language-specific preprocessing. In a **closed-loop neural architecture search (NAS)** process, **GPT-5**, **GPT-4o**, and **Claude Sonnet 4** independently propose candidate networks, train and evaluate them, and use performance feedback to improve the next design. The result is an **LLM-driven AutoML** workflow for **agentic AutoML** in document AI — closer to autonomous OCR model development than to one-shot prompting.
 
-This work is relevant to researchers working on **optical character recognition, handwritten text recognition, multilingual document intelligence, neural architecture search, AutoML, LLM agents, computer vision, and low-resource language processing**.
+We evaluate the approach on **Arabic**, **English**, and **Persian** handwritten text recognition. The setting is relevant to multilingual OCR, low-resource language processing, document intelligence, intelligent document processing, archive digitization, and automated computer-vision model design.
 
-**Keywords:** handwritten OCR, cross-lingual OCR, multilingual OCR, optical character recognition, handwritten text recognition, AutoML, neural architecture search, LLM-driven AutoML, large language models, GPT-5, GPT-4o, Claude Sonnet 4, LLM agents, automated model design, document intelligence, multilingual AI, Arabic handwriting recognition, Persian handwriting recognition, low-resource language processing, computer vision for text recognition.
+## Links
 
-**Citation:**
+- [IEEE Xplore](https://ieeexplore.ieee.org/abstract/document/11273810)
+- [DOI](https://doi.org/10.1109/ICCKE68588.2025.11273810)
+- [arXiv:2607.15509](https://arxiv.org/abs/2607.15509)
+- [Local PDF](https://mobinakashaniyan.github.io/papers/llm-driven-automl-cross-lingual-handwritten-ocr.pdf)
+- [Research summary](https://mobinakashaniyan.github.io/post/llm-driven-automl-cross-lingual-handwritten-ocr/)
+
+## Citation
 
 Kashaniyan, M., Ghassemi, A., & Mozayani, N. (2025). LLM-driven AutoML for cross-lingual handwritten OCR: Closed-loop neural architecture search with GPT-5, GPT-4o, and Claude Sonnet 4. In *2025 15th International Conference on Computer and Knowledge Engineering (ICCKE)*, IEEE, pp. 1–6. https://doi.org/10.1109/ICCKE68588.2025.11273810
 
