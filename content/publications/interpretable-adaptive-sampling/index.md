@@ -37,9 +37,9 @@ abstract: >-
   practical direction for more efficient test-time reasoning in large
   language models.
 
-summary: "Interpretable adaptive self-consistency. A fuzzy controller sets the sample budget, compared with best-of-N, self-certainty, majority voting, and compute-optimal test-time scaling."
+summary: "Interpretable adaptive SC / self-consistency. A fuzzy controller sets the CoT sample budget, compared with best-of-N, self-certainty, majority voting, RASC, ESC / early stopping, adaptive early stopping, and compute-optimal test-time scaling."
 
-tags: ["LLM Test-Time Scaling", "Adaptive Sampling", "Self-Consistency", "Self Consistency", "Self-Consistency Sampling", "Reasoning-Aware Self-Consistency", "RASC", "Early-Stopping Self-Consistency", "ESC", "Adaptive-Consistency", "Difficulty-Adaptive Self-Consistency", "Best-of-N", "Best-of-N Sampling", "Self-Certainty", "Majority Voting", "Borda Count", "Compute-Optimal Test-Time Scaling", "Chain-of-Thought", "Inference-Time Compute", "Efficient LLM Inference", "Large Language Models", "Test-Time Reasoning", "Interpretable AI", "Fuzzy Logic", "Adaptive Computation"]
+tags: ["LLM Test-Time Scaling", "Adaptive Sampling", "SC", "Self-Consistency", "Self Consistency", "Self-Consistency Sampling", "Adaptive Self-Consistency", "Universal Self-Consistency", "USC", "Reasoning-Aware Self-Consistency", "RASC", "Early Stopping", "Early-Stopping", "ES", "Early-Stopping Self-Consistency", "ESC", "Adaptive Early Stopping", "Adaptive Early-Stopping", "Adaptive-Consistency", "Adaptive Consistency", "Difficulty-Adaptive Self-Consistency", "Dynamic Self-Consistency", "Best-of-N", "Best-of-N Sampling", "Self-Certainty", "Majority Voting", "Borda Count", "Compute-Optimal Test-Time Scaling", "Chain-of-Thought", "Chain of Thought", "CoT", "COT", "Inference-Time Compute", "Efficient LLM Inference", "Large Language Models", "Test-Time Reasoning", "Interpretable AI", "Fuzzy Logic", "Adaptive Computation"]
 
 categories: ["Preprint", "Artificial Intelligence", "Large Language Models"]
 
@@ -74,13 +74,13 @@ Our method uses a lightweight fuzzy controller that combines estimated prompt co
 
 The approach is evaluated against fixed best-of-N sampling, compute-aware scaling, and self-certainty-based methods on question-answering and mathematical reasoning tasks. The results demonstrate that adaptive fuzzy control can reduce the average number of generated samples while maintaining competitive reasoning performance.
 
-This work is relevant to LLM test-time scaling, adaptive inference, compute-efficient AI, interpretable sampling, self-consistency, and efficient large language model reasoning.
+This work is relevant to LLM test-time scaling, adaptive inference, compute-efficient AI, interpretable sampling, **self-consistency (SC)**, **RASC**, **ESC / early stopping**, **adaptive early stopping**, **chain-of-thought (CoT / COT)**, and efficient large language model reasoning.
 
-**Keywords:** self-consistency, self consistency, adaptive self-consistency, Reasoning-Aware Self-Consistency, RASC, Early-Stopping Self-Consistency, ESC, Adaptive-Consistency, Difficulty-Adaptive Self-Consistency, best-of-N, self-certainty, majority voting, Borda count, compute-optimal test-time scaling, chain-of-thought, interpretable AI, fuzzy control.
+**Keywords:** SC, self-consistency, self consistency, adaptive self-consistency, Universal Self-Consistency, USC, Reasoning-Aware Self-Consistency, RASC, early stopping, ES, Early-Stopping Self-Consistency, ESC, adaptive early stopping, Adaptive-Consistency, Difficulty-Adaptive Self-Consistency, Dynamic Self-Consistency, best-of-N, self-certainty, majority voting, Borda count, compute-optimal test-time scaling, chain-of-thought, CoT, COT, interpretable AI, fuzzy control.
 
-This adaptive sampler is for **self-consistency**. The experiments compare it with **best-of-N**, **self-certainty**, **self-certainty with Borda aggregation**, **majority voting**, and **compute-optimal test-time scaling**. It is in the same family as **RASC**, **Early-Stopping Self-Consistency (ESC)**, **Adaptive-Consistency**, and **Difficulty-Adaptive Self-Consistency**, which also change how many reasoning paths are sampled.
+This adaptive sampler is for **self-consistency (SC)** over **chain-of-thought (CoT / COT)** paths. The experiments compare it with **best-of-N**, **self-certainty**, **self-certainty with Borda aggregation**, **majority voting**, and **compute-optimal test-time scaling**. It is in the same family as **RASC**, **Early-Stopping Self-Consistency (ESC / ES)**, **early stopping**, **adaptive early stopping**, **Universal Self-Consistency (USC)**, **Adaptive-Consistency**, **Difficulty-Adaptive Self-Consistency**, and **Dynamic Self-Consistency**, which also change how many reasoning paths are sampled.
 
-## Adaptive Self-Consistency
+## Adaptive Self-Consistency (SC), RASC, ESC, and CoT
 
 ## Citation
 

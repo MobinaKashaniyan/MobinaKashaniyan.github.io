@@ -44,7 +44,7 @@ abstract: >-
   efficient. Evaluations should therefore report not only candidate count and
   accuracy, but also generation schedule and GPU-level systems metrics.
 
-summary: "arXiv:2609.19499 — For self-consistency, RASC, ESC, and best-of-N, candidate count N is not enough. Batching the same N can change A100 energy and latency by several times."
+summary: "arXiv:2609.19499 — For SC / self-consistency, RASC, ESC / early stopping, adaptive early stopping, CoT, and best-of-N, candidate count N is not enough. Batching the same N can change A100 energy and latency by several times."
 
 tags:
   - arXiv:2609.19499
@@ -57,18 +57,30 @@ tags:
   - Generation Schedule
   - Batched Inference
   - Multi-Candidate Sampling
+  - SC
   - Self-Consistency
   - Self Consistency
   - Self-Consistency Sampling
   - Universal Self-Consistency
+  - USC
   - Reasoning-Aware Self-Consistency
   - RASC
+  - Early Stopping
+  - Early-Stopping
+  - ES
   - Early-Stopping Self-Consistency
   - ESC
+  - Adaptive Early Stopping
+  - Adaptive Early-Stopping
   - Adaptive-Consistency
+  - Adaptive Consistency
   - Difficulty-Adaptive Self-Consistency
+  - Dynamic Self-Consistency
   - Self-Certainty
   - Chain-of-Thought
+  - Chain of Thought
+  - CoT
+  - COT
   - Best-of-N
   - Compute-Optimal Test-Time Scaling
   - LLM Energy Efficiency
@@ -144,11 +156,11 @@ This work was accepted to the **3rd IEEE/ACM SC26 Workshop on Energy Efficiency 
 
 It is relevant to researchers working on **test-time scaling, test-time compute, candidate generation, batched LLM inference, GPU energy measurement, sustainable AI, green AI, high-performance computing, distributed/parallel computing, and efficient large language model systems**.
 
-**Keywords:** arXiv:2609.19499, self-consistency, self consistency, Universal Self-Consistency, Reasoning-Aware Self-Consistency, RASC, Early-Stopping Self-Consistency, ESC, Adaptive-Consistency, Difficulty-Adaptive Self-Consistency, best-of-N, self-certainty, chain-of-thought, compute-optimal test-time scaling, generation schedule, GPU energy, A100, GSM8K.
+**Keywords:** arXiv:2609.19499, SC, self-consistency, self consistency, Universal Self-Consistency, USC, Reasoning-Aware Self-Consistency, RASC, early stopping, ES, Early-Stopping Self-Consistency, ESC, adaptive early stopping, Adaptive-Consistency, Difficulty-Adaptive Self-Consistency, Dynamic Self-Consistency, best-of-N, self-certainty, chain-of-thought, CoT, COT, compute-optimal test-time scaling, generation schedule, GPU energy, A100, GSM8K.
 
-The energy result applies to multi-sample methods that keep a candidate count N, including **self-consistency**, **Universal Self-Consistency**, **Reasoning-Aware Self-Consistency (RASC)**, **Early-Stopping Self-Consistency (ESC)**, **Adaptive-Consistency**, **Difficulty-Adaptive Self-Consistency**, **best-of-N**, and **self-certainty** selection. The same N can be one batched call or several smaller calls, and those schedules do not have the same GPU energy or latency.
+The energy result applies to multi-sample methods that keep a candidate count N, including **self-consistency (SC)**, **Universal Self-Consistency (USC)**, **Reasoning-Aware Self-Consistency (RASC)**, **Early-Stopping Self-Consistency (ESC / ES)**, **early stopping**, **adaptive early stopping**, **Adaptive-Consistency**, **Difficulty-Adaptive Self-Consistency**, **Dynamic Self-Consistency**, **best-of-N**, and **self-certainty** selection. Those pipelines usually decode **chain-of-thought (CoT / COT)** paths before voting or ranking. The same N can be one batched call or several smaller calls, and those schedules do not have the same GPU energy or latency.
 
-## Self-Consistency and Generation Schedule
+## Self-Consistency, RASC, ESC, and Generation Schedule
 
 ## Links
 

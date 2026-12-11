@@ -4,7 +4,7 @@ date: 2026-09-16
 lastmod: 2026-09-17
 draft: false
 
-summary: "arXiv:2609.19499 — For self-consistency, RASC, ESC, Universal Self-Consistency, and best-of-N, sample count N is not enough. At N=8, 1×8 vs 8×1 changes A100 energy by about 4.6–4.9×."
+summary: "arXiv:2609.19499 — For SC / self-consistency, RASC, ESC / early stopping, adaptive early stopping, CoT / chain-of-thought, Universal Self-Consistency, and best-of-N, sample count N is not enough. At N=8, 1×8 vs 8×1 changes A100 energy by about 4.6–4.9×."
 
 authors:
   - admin
@@ -24,18 +24,30 @@ tags:
   - Batched Decoding
   - Batched Inference
   - Multi-Candidate Sampling
+  - SC
   - Self-Consistency
   - Self Consistency
   - Self-Consistency Sampling
   - Universal Self-Consistency
+  - USC
   - Reasoning-Aware Self-Consistency
   - RASC
+  - Early Stopping
+  - Early-Stopping
+  - ES
   - Early-Stopping Self-Consistency
   - ESC
+  - Adaptive Early Stopping
+  - Adaptive Early-Stopping
   - Adaptive-Consistency
+  - Adaptive Consistency
   - Difficulty-Adaptive Self-Consistency
+  - Dynamic Self-Consistency
   - Self-Certainty
   - Chain-of-Thought
+  - Chain of Thought
+  - CoT
+  - COT
   - Best-of-N Sampling
   - Compute-Optimal Test-Time Scaling
   - LLM Energy Efficiency
@@ -81,7 +93,7 @@ Our paper is now live on arXiv:
 
 ## What Is LLM Test-Time Scaling?
 
-**LLM test-time scaling**, also called **test-time compute** or **inference-time scaling**, improves large language model reasoning by spending more compute at inference time. A common approach is to generate multiple candidate answers and then aggregate them, for example with **self-consistency** or **best-of-N** selection.
+**LLM test-time scaling**, also called **test-time compute** or **inference-time scaling**, improves large language model reasoning by spending more compute at inference time. A common approach is to sample several **chain-of-thought (CoT / COT)** reasoning paths and aggregate them, for example with **self-consistency (SC)**, **best-of-N**, or related methods such as **Reasoning-Aware Self-Consistency (RASC)**, **Early-Stopping Self-Consistency (ESC / ES)**, **adaptive early stopping**, **Universal Self-Consistency (USC)**, **Adaptive-Consistency**, and **Difficulty-Adaptive Self-Consistency**.
 
 ## Why Candidate Count Alone Is Not Enough
 
@@ -165,6 +177,21 @@ Mobina Kashaniyan and Ali Jannesari
 ```
 
 Kashaniyan, M., & Jannesari, A. (2026). Sample count is not enough: Candidate-generation strategy shapes the energy and performance of LLM test-time scaling. *arXiv preprint arXiv:2609.19499*. https://doi.org/10.48550/arXiv.2609.19499
+
+## Related Methods: SC, RASC, ESC, Early Stopping, and CoT
+
+These energy findings matter for any multi-sample pipeline that keeps a candidate budget **N**, including:
+
+- **Self-consistency (SC)** and **self-consistency sampling**
+- **Universal Self-Consistency (USC)**
+- **Reasoning-Aware Self-Consistency (RASC)**
+- **Early-Stopping Self-Consistency (ESC)**, **early stopping (ES)**, and **adaptive early stopping**
+- **Adaptive-Consistency** and **Difficulty-Adaptive Self-Consistency**
+- **Dynamic Self-Consistency**
+- **Best-of-N** and **self-certainty** selection
+- **Chain-of-thought (CoT / COT)** decoding used to generate those candidates
+
+Whether the method uses fixed SC, RASC, ESC-style early stopping, or adaptive early stopping, the same **N** can still be one batched call or many serial calls, and those schedules do not have the same GPU energy or latency.
 
 ## LLM Test-Time Scaling Energy and Performance
 
