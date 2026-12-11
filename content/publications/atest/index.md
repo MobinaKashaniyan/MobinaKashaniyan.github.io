@@ -45,7 +45,7 @@ abstract: >-
   42.4% of the queries. Including offline calibration, ATEST-Online uses 42× less
   GPU time and 48× less energy than ATEST-Calibrated.
 
-summary: "ATEST (RATTS) is resource-aware self-consistency. Unlike fixed self-consistency, RASC, ESC, and Adaptive-Consistency, it also uses live GPU cost. arXiv:2610.25519."
+summary: "ATEST (RATTS) is resource-aware SC / self-consistency. Unlike fixed SC, RASC, ESC / early stopping, adaptive early stopping, and Adaptive-Consistency, it also uses live GPU cost for CoT samples. arXiv:2610.25519."
 
 tags:
   - ATEST
@@ -74,19 +74,29 @@ tags:
   - NVIDIA A100
   - NVIDIA L40S
   - GSM8K
+  - SC
   - Self-Consistency
   - Self Consistency
   - Self-Consistency Sampling
+  - Universal Self-Consistency
+  - USC
   - Reasoning-Aware Self-Consistency
   - RASC
+  - Early Stopping
+  - Early-Stopping
+  - ES
   - Early-Stopping Self-Consistency
   - ESC
+  - Adaptive Early Stopping
+  - Adaptive Early-Stopping
   - Adaptive-Consistency
   - Adaptive Consistency
   - Difficulty-Adaptive Self-Consistency
   - Dynamic Self-Consistency
   - Chain-of-Thought
   - Chain of Thought
+  - CoT
+  - COT
   - Best-of-N
   - Compute-Optimal Test-Time Scaling
   - cs.LG
@@ -135,7 +145,7 @@ links:
 
 **New preprint:** [arXiv:2610.25519](https://arxiv.org/abs/2610.25519) — **ATEST: Adaptive Resource-Aware Test-Time Scaling for LLM Inference** by **Mobina Kashaniyan** and **Ali Jannesari**.
 
-ATEST is a **resource-aware test-time scaling** method, also called **RATTS (Resource-Aware Test-Time Scaling)**. It targets **self-consistency**: the model draws several answers and keeps the plurality vote. Standard self-consistency uses a fixed sample count whether the GPU is idle or busy. ATEST reads the live GPU state and skips extra self-consistency samples when they are not worth their current energy cost.
+ATEST is a **resource-aware test-time scaling** method, also called **RATTS (Resource-Aware Test-Time Scaling)**. It targets **self-consistency (SC)**: the model draws several **chain-of-thought (CoT / COT)** answers and keeps the plurality vote. Standard SC uses a fixed sample count whether the GPU is idle or busy. Methods such as **RASC**, **ESC / ES early stopping**, **adaptive early stopping**, **USC**, and **Adaptive-Consistency** adapt the budget from agreement or difficulty, but still treat sample cost as fixed. ATEST reads the live GPU state and skips extra SC samples when they are not worth their current energy cost.
 
 On an **NVIDIA A100**, the same four-sample query uses up to **4.1× more energy** when other jobs load the GPU. A GSM8K query that costs **121.7 J** on an idle GPU can cost **455.6 J** on a busy one.
 
@@ -145,11 +155,11 @@ On GSM8K at high load, ATEST-Online keeps **60.0% accuracy** and answers every q
 
 This work follows our earlier result that [candidate count alone is not enough](https://arxiv.org/abs/2609.19499) to describe the systems cost of test-time scaling. ATEST asks the next question: what does one more sample cost on the GPU right now?
 
-**Keywords:** ATEST, RATTS, self-consistency, self consistency, Reasoning-Aware Self-Consistency, RASC, Early-Stopping Self-Consistency, ESC, Adaptive-Consistency, Difficulty-Adaptive Self-Consistency, Dynamic Self-Consistency, chain-of-thought, best-of-N, compute-optimal test-time scaling, GPU load, arXiv:2610.25519.
+**Keywords:** ATEST, RATTS, SC, self-consistency, self consistency, Universal Self-Consistency, USC, Reasoning-Aware Self-Consistency, RASC, early stopping, ES, Early-Stopping Self-Consistency, ESC, adaptive early stopping, Adaptive-Consistency, Difficulty-Adaptive Self-Consistency, Dynamic Self-Consistency, chain-of-thought, CoT, COT, best-of-N, compute-optimal test-time scaling, GPU load, arXiv:2610.25519.
 
-ATEST is for the same setting as fixed **self-consistency**, **Reasoning-Aware Self-Consistency (RASC)**, **Early-Stopping Self-Consistency (ESC)**, **Adaptive-Consistency**, **Difficulty-Adaptive Self-Consistency**, and **Dynamic Self-Consistency**. Those methods decide how many samples a query needs. ATEST also asks what the next sample costs on the GPU right now.
+ATEST is for the same setting as fixed **self-consistency (SC)**, **Universal Self-Consistency (USC)**, **Reasoning-Aware Self-Consistency (RASC)**, **Early-Stopping Self-Consistency (ESC / ES)**, **early stopping**, **adaptive early stopping**, **Adaptive-Consistency**, **Difficulty-Adaptive Self-Consistency**, and **Dynamic Self-Consistency**. Those methods decide how many **CoT** samples a query needs. ATEST also asks what the next sample costs on the GPU right now.
 
-## Self-Consistency under GPU Load
+## Self-Consistency (SC), RASC, ESC, and CoT under GPU Load
 
 ## Links
 
