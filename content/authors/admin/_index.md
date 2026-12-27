@@ -41,9 +41,6 @@ social:
   - icon: google-scholar
     icon_pack: ai
     link: https://scholar.google.com/citations?user=WcGHM0sAAAAJ&hl=en
-  - icon: cv
-    icon_pack: ai
-    link: files/resume/mobina-kashaniyan-cv.pdf
 highlight_name: true
 ---
 
@@ -51,4 +48,4 @@ I am a Ph.D. student in Computer Science at Iowa State University with research 
 
 My latest paper, [ATEST (arXiv:2610.25519)](https://arxiv.org/abs/2610.25519), is adaptive resource-aware test-time scaling for LLM inference: the same sample budget can cost 4.1× more energy when the GPU is busy. Also see [Sample Count Is Not Enough (arXiv:2609.19499)](https://arxiv.org/abs/2609.19499), accepted to EESP@SC26.
 
-Find my publications on [Google Scholar](https://scholar.google.com/citations?user=WcGHM0sAAAAJ&hl=en) or download my [CV](/files/resume/mobina-kashaniyan-cv.pdf).
+Find my publications on [Google Scholar](https://scholar.google.com/citations?user=WcGHM0sAAAAJ&hl=en).
