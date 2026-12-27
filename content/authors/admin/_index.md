@@ -25,10 +25,8 @@ education:
       description: GPA 3.95/4
     - course: B.Sc. in Computer Engineering
       institution: Iran University of Science and Technology
-      year: 2017 – 2021
     - course: Diploma in Mathematics and Physics
       institution: Farzanegan High School (NODET)
-      year: 2013 – 2017
 social:
   - icon: envelope
     icon_pack: fas

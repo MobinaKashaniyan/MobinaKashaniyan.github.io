@@ -24,7 +24,6 @@ design:
   <div class="mk-timeline-item" data-reveal>
     <div class="mk-timeline-header">
       <h3>B.Sc. in Computer Engineering</h3>
-      <span class="mk-badge">2017 – 2021</span>
     </div>
     <div class="mk-timeline-org"><a href="http://www.iust.ac.ir/" target="_blank" rel="noopener">Iran University of Science and Technology</a> · Tehran, Iran</div>
     <div class="mk-meta-row">
@@ -40,7 +39,6 @@ design:
   <div class="mk-timeline-item" data-reveal>
     <div class="mk-timeline-header">
       <h3>Diploma in Mathematics and Physics</h3>
-      <span class="mk-badge">2013 – 2017</span>
     </div>
     <div class="mk-timeline-org"><a href="https://en.wikipedia.org/wiki/Tehran_Farzanegan_School" target="_blank" rel="noopener">Farzanegan High School (NODET)</a> · Tehran, Iran</div>
     <div class="mk-meta-row">
