@@ -16,9 +16,6 @@ design:
       <span class="mk-badge">2024 – Present</span>
     </div>
     <div class="mk-timeline-org"><a href="https://www.iastate.edu/" target="_blank" rel="noopener">Iowa State University</a> · Ames, Iowa</div>
-    <div class="mk-meta-row">
-      <span class="mk-meta-chip">GPA: 3.95/4</span>
-    </div>
   </div>
 
   <div class="mk-timeline-item" data-reveal>
@@ -26,10 +23,6 @@ design:
       <h3>B.Sc. in Computer Engineering</h3>
     </div>
     <div class="mk-timeline-org"><a href="http://www.iust.ac.ir/" target="_blank" rel="noopener">Iran University of Science and Technology</a> · Tehran, Iran</div>
-    <div class="mk-meta-row">
-      <span class="mk-meta-chip">GPA: 17.15/20 (3.62/4)</span>
-      <span class="mk-meta-chip">Last 30 credits: 19.15/20</span>
-    </div>
     <div class="mk-timeline-body">
       <strong>Thesis:</strong> A consensus-based auto-scaling approach for serverless environments<br>
       <em>An auto-scaling approach using machine learning to detect future workloads and predict necessary resource scaling.</em>
@@ -43,7 +36,6 @@ design:
     <div class="mk-timeline-org"><a href="https://en.wikipedia.org/wiki/Tehran_Farzanegan_School" target="_blank" rel="noopener">Farzanegan High School (NODET)</a> · Tehran, Iran</div>
     <div class="mk-meta-row">
       <span class="mk-meta-chip">National Organization for Development of Exceptional Talents</span>
-      <span class="mk-meta-chip">GPA: 19.37/20 (4.0/4)</span>
     </div>
   </div>
 </div>
